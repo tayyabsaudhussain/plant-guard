@@ -1,5 +1,17 @@
 # Training the Plant Guard classifier
 
+## Easiest: the Colab notebook
+
+Open `ml/train_colab.ipynb` in Google Colab (File → Upload notebook, or from GitHub),
+switch to a **T4 GPU**, add a read-only GitHub token as the Colab secret `GH_TOKEN`
+(instructions are in the notebook), and run all cells. It downloads PlantVillage from
+Kaggle, trains, evaluates, exports, and gives you a zip to unzip into `backend/models/`.
+Set `QUICK_RUN = True` first for a 5-minute check that everything works.
+
+The steps below are what the notebook runs, if you'd rather run them yourself.
+
+## Running the scripts directly
+
 Train on a free Google Colab GPU (Runtime → Change runtime type → T4 GPU). On a CPU
 it works but is slow.
 
