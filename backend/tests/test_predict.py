@@ -22,6 +22,21 @@ def test_predict_disease_flow(client, user_headers):
     assert client.get(body["image_url"]).status_code == 200
 
 
+def test_photo_survives_wiped_disk(client, user_headers):
+    """Free hosts wipe the disk on restart; the photo must come back from the database."""
+    import os
+    from pathlib import Path
+
+    url = upload(client, user_headers).json()["image_url"]
+    name = url.rsplit("/", 1)[1]
+    (Path(os.environ["UPLOAD_DIR"]) / name).unlink()
+    r = client.get(url)
+    assert r.status_code == 200
+    assert r.headers["content-type"] == "image/jpeg"
+    assert r.content[:2] == b"\xff\xd8"  # JPEG header
+    assert client.get("/uploads/does-not-exist.jpg").status_code == 404
+
+
 def test_predict_falls_back_when_llm_down(client, user_headers, monkeypatch):
     from app.services import llm
 

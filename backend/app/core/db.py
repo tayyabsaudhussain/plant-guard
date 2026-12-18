@@ -36,3 +36,15 @@ def init_db() -> None:
         with engine.begin() as conn:
             conn.execute(text("CREATE EXTENSION IF NOT EXISTS vector"))
     Base.metadata.create_all(engine)
+    _add_missing_columns()
+
+
+def _add_missing_columns() -> None:
+    """Tiny migration step: add columns introduced after a database was created."""
+    from sqlalchemy import inspect
+
+    have = {c["name"] for c in inspect(engine).get_columns("predictions")}
+    if "image_data" not in have:
+        kind = "BYTEA" if is_postgres() else "BLOB"
+        with engine.begin() as conn:
+            conn.execute(text(f"ALTER TABLE predictions ADD COLUMN image_data {kind}"))

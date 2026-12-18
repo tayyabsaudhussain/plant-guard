@@ -56,10 +56,22 @@ def looks_like_plant(img: Image.Image, min_fraction: float = 0.12) -> bool:
     return float(plant.mean()) >= min_fraction
 
 
-def save_upload(img: Image.Image, ext: str) -> str:
-    """Save a re-encoded copy (strips metadata such as GPS). Returns the file name."""
+STORED_MAX_SIDE = 1024
+
+
+def save_upload(img: Image.Image, ext: str) -> tuple[str, bytes]:
+    """Re-encode a copy (strips metadata such as GPS), capped at 1024 px.
+
+    Writes it to the upload folder as a cache and returns (file name, bytes);
+    the bytes are stored in the database so the photo outlives the disk.
+    """
     s = get_settings()
     Path(s.upload_dir).mkdir(parents=True, exist_ok=True)
-    name = f"{uuid.uuid4().hex}{ext}"
-    img.save(Path(s.upload_dir) / name)
-    return name
+    name = f"{uuid.uuid4().hex}.jpg"
+    copy = img.convert("RGB")
+    copy.thumbnail((STORED_MAX_SIDE, STORED_MAX_SIDE))
+    buf = io.BytesIO()
+    copy.save(buf, format="JPEG", quality=85)
+    data = buf.getvalue()
+    (Path(s.upload_dir) / name).write_bytes(data)
+    return name, data

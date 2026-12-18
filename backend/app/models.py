@@ -1,7 +1,17 @@
 from datetime import UTC, datetime
 
 from pgvector.sqlalchemy import Vector
-from sqlalchemy import JSON, Boolean, DateTime, Float, ForeignKey, Integer, String, Text
+from sqlalchemy import (
+    JSON,
+    Boolean,
+    DateTime,
+    Float,
+    ForeignKey,
+    Integer,
+    LargeBinary,
+    String,
+    Text,
+)
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.core.config import get_settings
@@ -53,7 +63,9 @@ class Prediction(Base):
 
     id: Mapped[int] = mapped_column(primary_key=True)
     user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
-    image_path: Mapped[str] = mapped_column(String(255))
+    image_path: Mapped[str] = mapped_column(String(255), index=True)
+    # The photo itself, so it survives hosts whose disk is wiped on restart.
+    image_data: Mapped[bytes | None] = mapped_column(LargeBinary, nullable=True, deferred=True)
     label: Mapped[str | None] = mapped_column(String(120), nullable=True)
     disease_id: Mapped[int | None] = mapped_column(
         ForeignKey("diseases.id", ondelete="SET NULL"), nullable=True

@@ -34,6 +34,7 @@ erDiagram
         int user_id FK
         int disease_id FK
         string image_path
+        bytes image_data "JPEG, max 1024 px"
         string label
         float confidence
         json top_k

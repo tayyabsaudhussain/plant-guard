@@ -1,13 +1,16 @@
 from contextlib import asynccontextmanager
 from pathlib import Path
 
-from fastapi import FastAPI
+from fastapi import Depends, FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse, Response
+from sqlalchemy import select
+from sqlalchemy.orm import Session
 
 from app.core.config import get_settings
-from app.core.db import init_db
+from app.core.db import get_db, init_db
 from app.core.logging import setup_logging
+from app.models import Prediction
 from app.routers import admin, auth, chat, diseases, predict
 from app.services import tracing
 from app.services.classifier import get_classifier
@@ -42,7 +45,26 @@ for r in (auth.router, predict.router, chat.router, diseases.router, admin.route
     app.include_router(r, prefix="/api")
 
 Path(settings.upload_dir).mkdir(parents=True, exist_ok=True)
-app.mount("/uploads", StaticFiles(directory=settings.upload_dir), name="uploads")
+
+
+@app.get("/uploads/{name}", include_in_schema=False)
+def uploaded_image(name: str, db: Session = Depends(get_db)) -> Response:
+    """Serve a scan photo: from the disk cache if present, else from the database.
+
+    Names are random UUIDs, so they work as unguessable links (an <img> tag
+    cannot send the login token).
+    """
+    if "/" in name or "\\" in name or name.startswith("."):
+        raise HTTPException(404)
+    path = Path(settings.upload_dir) / name
+    if path.is_file():
+        return FileResponse(path)
+    data = db.scalar(select(Prediction.image_data).where(Prediction.image_path == name))
+    if not data:
+        raise HTTPException(404)
+    path.write_bytes(data)  # refill the cache
+    return Response(data, media_type="image/jpeg",
+                    headers={"Cache-Control": "public, max-age=604800"})
 
 
 @app.get("/api/health", tags=["health"])

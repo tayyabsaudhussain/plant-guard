@@ -46,8 +46,9 @@ def predict(
     except ModelNotReady as e:
         raise HTTPException(status.HTTP_503_SERVICE_UNAVAILABLE, str(e)) from None
 
+    name, stored = save_upload(img, ext)
     p = Prediction(
-        user_id=user.id, image_path=save_upload(img, ext), label=result.label,
+        user_id=user.id, image_path=name, image_data=stored, label=result.label,
         disease_id=result.disease.id if result.disease else None,
         confidence=result.confidence, top_k=result.top_k, status=result.status,
         advice=result.advice, sources=result.sources, steps=result.steps,
