@@ -19,7 +19,9 @@ export default function Chat() {
 
   const loadSessions = () => api("/chat/sessions").then(setSessions).catch(() => {});
   useEffect(() => { loadSessions(); }, []);
-  useEffect(() => bottom.current?.scrollIntoView({ behavior: "smooth" }), [messages]);
+  useEffect(() => {
+    bottom.current?.scrollIntoView({ behavior: "smooth" });
+  }, [messages]);
 
   async function open(id) {
     setSessionId(id);

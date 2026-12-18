@@ -94,7 +94,8 @@ def run_scan(db: Session, img: Image.Image, classifier: Classifier) -> ScanResul
     top_k = [
         {
             "label": p["label"],
-            "name": known[p["label"]].name if p["label"] in known else p["label"],
+            "name": (f"{known[p['label']].crop}: {known[p['label']].name}"
+                     if p["label"] in known else p["label"]),
             "confidence": round(p["confidence"], 4),
         }
         for p in preds
