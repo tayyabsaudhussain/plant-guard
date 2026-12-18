@@ -1,0 +1,6 @@
+{
+  "accuracy": 0.9965034965034965,
+  "macro_f1": 0.9967093533526923,
+  "n_images": 3432,
+  "data": "data/splits/test"
+}
