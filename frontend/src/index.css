@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-leaf-50: #f0f7f1;
+  --color-leaf-100: #dcefe0;
+  --color-leaf-500: #2f8a4a;
+  --color-leaf-600: #23733c;
+  --color-leaf-700: #1b5c30;
+  --color-leaf-900: #0f3a1d;
+}
+
+body {
+  @apply bg-leaf-50 text-stone-800 antialiased;
+}
+
+.card {
+  @apply rounded-2xl bg-white p-5 shadow-sm ring-1 ring-stone-200;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-leaf-600 px-4 py-2.5
+    font-medium text-white transition hover:bg-leaf-700 disabled:cursor-not-allowed
+    disabled:opacity-50;
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 font-medium
+    text-leaf-700 ring-1 ring-leaf-600/30 transition hover:bg-leaf-100;
+}
+
+.input {
+  @apply w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 outline-none
+    focus:border-leaf-500 focus:ring-2 focus:ring-leaf-500/30;
+}
+
+.prose-advice h1, .prose-advice h2, .prose-advice h3 { @apply mt-4 font-semibold; }
+.prose-advice p { @apply my-2; }
+.prose-advice ul { @apply my-2 list-disc pl-5; }
+.prose-advice strong { @apply mt-3 block font-semibold text-leaf-900; }

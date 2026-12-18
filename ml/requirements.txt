@@ -1,0 +1,8 @@
+torch>=2.3
+torchvision>=0.18
+scikit-learn>=1.5
+matplotlib>=3.9
+onnx>=1.16
+onnxscript>=0.1
+onnxruntime>=1.19
+pillow>=10.4

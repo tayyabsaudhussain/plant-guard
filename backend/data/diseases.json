@@ -1,0 +1,152 @@
+[
+  {
+    "label": "Pepper,_bell___Bacterial_spot",
+    "crop": "Pepper",
+    "name": "Bacterial spot",
+    "is_healthy": false,
+    "description": "A bacterial disease (Xanthomonas species) that spreads in warm, wet weather through rain splash, irrigation water, infected seed and transplants.",
+    "symptoms": "- Small, water-soaked spots on leaves that turn brown to dark brown\n- Spots may have a yellow halo and can merge into larger dead areas\n- Heavily infected leaves turn yellow and drop\n- Raised, scabby spots on fruit",
+    "treatment": "- Remove and destroy badly infected leaves and plants\n- Avoid overhead watering; water at the base of the plant\n- Do not work with plants while they are wet\n- Copper-based bactericides can slow spread when applied early; follow the product label",
+    "prevention": "- Use certified disease-free seed and healthy transplants\n- Rotate away from peppers and tomatoes for 2-3 years\n- Space plants for good air flow\n- Clean tools and remove crop debris after harvest"
+  },
+  {
+    "label": "Pepper,_bell___healthy",
+    "crop": "Pepper",
+    "name": "Healthy",
+    "is_healthy": true,
+    "description": "No signs of disease were detected on this pepper leaf.",
+    "symptoms": "",
+    "treatment": "",
+    "prevention": "Keep it that way: water at the base of the plant, keep leaves dry, space plants for air flow, and check the undersides of leaves weekly for spots or pests."
+  },
+  {
+    "label": "Potato___Early_blight",
+    "crop": "Potato",
+    "name": "Early blight",
+    "is_healthy": false,
+    "description": "A fungal disease (Alternaria solani) that usually starts on older, lower leaves and is worse on stressed plants and in warm weather with alternating wet and dry periods.",
+    "symptoms": "- Dark brown spots with concentric rings, like a target\n- Spots often bounded by leaf veins, giving them an angular shape\n- Yellowing of the leaf around the spots\n- Lower, older leaves affected first",
+    "treatment": "- Remove heavily spotted lower leaves\n- Keep plants well fed and watered to reduce stress\n- Protectant fungicides (for example chlorothalonil or mancozeb products) can be used when disease is first seen; follow the label and local advice",
+    "prevention": "- Rotate crops; avoid planting potatoes or tomatoes in the same place for 2-3 years\n- Use certified seed potatoes\n- Remove and destroy plant debris after harvest\n- Avoid overhead irrigation late in the day"
+  },
+  {
+    "label": "Potato___Late_blight",
+    "crop": "Potato",
+    "name": "Late blight",
+    "is_healthy": false,
+    "description": "A very destructive disease caused by the water mould Phytophthora infestans. It spreads fast in cool, humid weather and can destroy a field within days.",
+    "symptoms": "- Pale green to dark brown, water-soaked patches, often starting at leaf tips and edges\n- White, fuzzy growth on the underside of leaves in humid conditions\n- Dark lesions on stems\n- Brown, firm rot on tubers",
+    "treatment": "- Act quickly: remove and destroy infected plants (do not compost them)\n- Contact your local agricultural extension officer, as late blight spreads between farms\n- Fungicides labelled for late blight are protective and work best before infection spreads; follow the label",
+    "prevention": "- Plant certified disease-free seed potatoes and resistant varieties where available\n- Destroy volunteer potatoes and cull piles\n- Hill soil over tubers to protect them\n- Keep foliage dry and allow good air movement"
+  },
+  {
+    "label": "Potato___healthy",
+    "crop": "Potato",
+    "name": "Healthy",
+    "is_healthy": true,
+    "description": "No signs of disease were detected on this potato leaf.",
+    "symptoms": "",
+    "treatment": "",
+    "prevention": "Keep checking regularly, especially in cool, humid weather when late blight spreads. Rotate crops each season and use certified seed potatoes."
+  },
+  {
+    "label": "Tomato___Bacterial_spot",
+    "crop": "Tomato",
+    "name": "Bacterial spot",
+    "is_healthy": false,
+    "description": "A bacterial disease (Xanthomonas species) favoured by warm, wet weather. It spreads by rain splash, overhead watering, handling wet plants, and infected seed.",
+    "symptoms": "- Small, dark, water-soaked spots on leaves, sometimes with a yellow halo\n- Spots may merge so leaves look scorched\n- Small, raised, scabby spots on fruit",
+    "treatment": "- Remove infected leaves and badly affected plants\n- Avoid overhead watering and working with wet plants\n- Copper-based products may slow spread when used early; follow the label",
+    "prevention": "- Use disease-free seed and transplants\n- Rotate crops for 2-3 years away from tomatoes and peppers\n- Stake or cage plants to keep leaves off the soil\n- Clean tools and remove debris after the season"
+  },
+  {
+    "label": "Tomato___Early_blight",
+    "crop": "Tomato",
+    "name": "Early blight",
+    "is_healthy": false,
+    "description": "A common fungal disease (Alternaria species) that starts on older, lower leaves and moves upwards. Spores survive in soil and plant debris.",
+    "symptoms": "- Brown spots with concentric rings (target-like) on lower leaves\n- Yellow tissue around the spots\n- Leaves dry up and fall, exposing fruit to sunscald\n- Dark, sunken spots near the stem end of fruit",
+    "treatment": "- Remove infected lower leaves and destroy them\n- Mulch the soil to stop spores splashing onto leaves\n- Protectant fungicides can be used when spots first appear; follow the label and local advice",
+    "prevention": "- Rotate crops; avoid tomatoes, potatoes and eggplant in the same spot for 2-3 years\n- Water at the base, in the morning\n- Space and stake plants for air flow\n- Remove plant debris at the end of the season"
+  },
+  {
+    "label": "Tomato___Late_blight",
+    "crop": "Tomato",
+    "name": "Late blight",
+    "is_healthy": false,
+    "description": "A fast-spreading disease caused by the water mould Phytophthora infestans, the same pathogen that affects potatoes. Cool, wet weather favours it.",
+    "symptoms": "- Large, greasy-looking, grey-green to brown patches on leaves\n- White fuzzy growth on leaf undersides in humid weather\n- Brown streaks on stems\n- Firm, brown, greasy-looking areas on fruit",
+    "treatment": "- Remove and destroy infected plants promptly; bag them, don't compost\n- Tell neighbours and the local extension officer, since it spreads by wind\n- Fungicides labelled for late blight protect healthy plants; follow the label",
+    "prevention": "- Grow resistant varieties where available\n- Keep tomatoes away from potato fields and destroy volunteer potatoes\n- Keep foliage dry and well ventilated\n- Inspect plants often during cool, wet spells"
+  },
+  {
+    "label": "Tomato___Leaf_Mold",
+    "crop": "Tomato",
+    "name": "Leaf mould",
+    "is_healthy": false,
+    "description": "A fungal disease (Passalora fulva) mostly seen in greenhouses and tunnels with high humidity and poor air movement.",
+    "symptoms": "- Pale green or yellow patches on the upper side of leaves\n- Olive-green to brown velvety mould on the underside, below the patches\n- Older leaves affected first; leaves curl, wither and drop",
+    "treatment": "- Lower humidity: ventilate, open vents and avoid wetting leaves\n- Remove and destroy infected leaves\n- Fungicides can help in severe cases; follow the label",
+    "prevention": "- Keep relative humidity below about 85% in protected cropping\n- Space and prune plants for air movement\n- Use resistant varieties\n- Clean the greenhouse between crops"
+  },
+  {
+    "label": "Tomato___Septoria_leaf_spot",
+    "crop": "Tomato",
+    "name": "Septoria leaf spot",
+    "is_healthy": false,
+    "description": "A fungal disease (Septoria lycopersici) that thrives in wet, humid weather and spreads by splashing water. It mainly attacks leaves.",
+    "symptoms": "- Many small, round spots with dark brown edges and grey or tan centres\n- Tiny black dots (spore bodies) in the centre of spots\n- Starts on lower leaves; leaves yellow and drop",
+    "treatment": "- Remove infected lower leaves\n- Mulch to reduce soil splash and water at the base\n- Protectant fungicides can slow spread; follow the label",
+    "prevention": "- Rotate crops and remove debris after harvest\n- Control weeds such as nightshade that host the fungus\n- Stake plants and allow air flow\n- Avoid working with wet plants"
+  },
+  {
+    "label": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "crop": "Tomato",
+    "name": "Two-spotted spider mite",
+    "is_healthy": false,
+    "description": "Not a disease but a pest: tiny mites (Tetranychus urticae) that suck sap from the underside of leaves. They multiply quickly in hot, dry, dusty conditions.",
+    "symptoms": "- Fine yellow or white speckling (stippling) on leaves\n- Leaves turn bronze or yellow and dry out\n- Fine webbing on the underside of leaves and between stems\n- Tiny moving dots visible with a hand lens",
+    "treatment": "- Spray the underside of leaves with a strong jet of water to knock mites off\n- Remove heavily infested leaves\n- Insecticidal soap or horticultural oil can help; test on a few leaves first and follow the label\n- Avoid broad-spectrum insecticides, which kill the mites' natural enemies",
+    "prevention": "- Keep plants well watered; drought stress favours mites\n- Reduce dust around the field\n- Encourage natural predators such as predatory mites and ladybirds\n- Check leaf undersides regularly in hot weather"
+  },
+  {
+    "label": "Tomato___Target_Spot",
+    "crop": "Tomato",
+    "name": "Target spot",
+    "is_healthy": false,
+    "description": "A fungal disease (Corynespora cassiicola) common in warm, humid climates. It affects leaves, stems and fruit.",
+    "symptoms": "- Small, water-soaked spots that grow into brown lesions with light centres\n- Concentric rings inside the spots\n- Spots may have a yellow halo; leaves can drop\n- Sunken spots on fruit",
+    "treatment": "- Remove infected leaves and improve air flow by pruning lower leaves\n- Avoid overhead watering\n- Fungicides can help when started early; follow the label",
+    "prevention": "- Rotate crops and remove debris after harvest\n- Space and stake plants\n- Water early in the day so leaves dry quickly"
+  },
+  {
+    "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "crop": "Tomato",
+    "name": "Tomato yellow leaf curl virus",
+    "is_healthy": false,
+    "description": "A viral disease spread by whiteflies (Bemisia tabaci). There is no cure for infected plants; management focuses on controlling whiteflies and removing sources of the virus.",
+    "symptoms": "- Upward curling and cupping of leaves\n- Yellowing of leaf edges\n- Small, crumpled leaves and stunted plants\n- Flowers drop and fruit set is poor",
+    "treatment": "- Pull out and destroy infected plants early to stop spread (bag them first to trap whiteflies)\n- Control whiteflies with yellow sticky traps and, where needed, products labelled for whitefly\n- There is no spray that cures a virus-infected plant",
+    "prevention": "- Use resistant varieties\n- Raise seedlings under insect-proof netting\n- Remove weeds that host whiteflies\n- Avoid planting new tomatoes next to older infected crops"
+  },
+  {
+    "label": "Tomato___Tomato_mosaic_virus",
+    "crop": "Tomato",
+    "name": "Tomato mosaic virus",
+    "is_healthy": false,
+    "description": "A very stable virus that spreads mainly by contact: hands, tools, clothing and infected seed. It can survive for a long time in plant debris.",
+    "symptoms": "- Light and dark green mottled (mosaic) pattern on leaves\n- Leaves may be distorted, fern-like or curled\n- Stunted growth and reduced yield\n- Uneven ripening of fruit",
+    "treatment": "- Remove and destroy infected plants\n- Wash hands with soap and disinfect tools after handling plants\n- There is no chemical cure for the virus",
+    "prevention": "- Use certified virus-free seed and resistant varieties\n- Don't smoke or handle tobacco near plants\n- Disinfect tools, stakes and trays between crops\n- Handle healthy plants before suspect ones"
+  },
+  {
+    "label": "Tomato___healthy",
+    "crop": "Tomato",
+    "name": "Healthy",
+    "is_healthy": true,
+    "description": "No signs of disease were detected on this tomato leaf.",
+    "symptoms": "",
+    "treatment": "",
+    "prevention": "Keep it that way: water at the base in the morning, mulch the soil, stake plants for air flow, and check lower leaves and leaf undersides every week."
+  }
+]
